@@ -1,0 +1,6 @@
+{
+  "name": "PATIENT ZERO",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:4-24",
+  "postCreateCommand": "if [ -f package-lock.json ]; then npm ci; fi",
+  "forwardPorts": [5173]
+}
